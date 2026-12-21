@@ -1,6 +1,6 @@
 # Hallucination & Safety Audit for Child-Facing AI
 
-A systematic red-teaming and evaluation framework designed for Claude-powered, child-facing AI features. Because AI systems that interact with children—or generate insights about them—require a higher standard of safety and accuracy, this framework establishes adversarial testing protocols, structured failure-mode documentation, and implementable engineering guardrails.
+A systematic red-teaming and evaluation framework designed for Claude-powered, child-facing AI features. Because AI systems that interact with children or generate insights about them require a higher standard of safety and accuracy, this framework establishes adversarial testing protocols, structured failure-mode documentation, and implementable engineering guardrails.
 
 ## Scope of Audited Pipelines
 This audit framework covers four core AI features:
